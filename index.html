@@ -1,0 +1,68 @@
+<!-- create an introduction website -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Introduction</title>
+    <link rel="stylesheet" href="style.css">
+    <style>body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+}
+
+.card {
+    background: rgb(243, 162, 162);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 1 4px 8px rgba(42, 34, 34, 0.1);
+    text-align:center;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #0056b3;
+}    
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* This makes the image a circle */
+    object-fit: cover;  /* Prevents the image from stretching */
+    border: 3px solid #007bff;
+    margin-bottom: 1rem;
+}
+</style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- image as profile -->
+
+        <img src="C:\Users\dixit\CrossDevice\Yash's A06 (1)\storage\DCIM\Snapchat\Snapchat-588870839.jpg" alt="Profile Picture" class="profile-img">
+        <h1>Hello, I'm <span id="name">yash</span></h1>
+        <p>I am a web developer passionate about creating clean designs.</p>
+        <button id="colorBtn">Change Theme</button>
+       
+    </div>
+    <script>    const btn = document.getElementById('colorBtn');
+
+btn.addEventListener('click', () => {
+    // Generates a random color
+    const randomColor = Math.floor(Math.random()*16777215).toString(16);
+    document.body.style.backgroundColor = "#" + randomColor;
+});
+</script>
+</body>
+</html>
